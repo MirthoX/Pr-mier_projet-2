@@ -1,0 +1,216 @@
+h1 { 
+  color: rgb(5, 86, 3); 
+  font-size: 2.2rem;
+}
+
+body {
+  background-color: aqua;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #0E4D2F;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.photo-ronde {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+hr{
+    border: none;
+    border-top: 1px solid #f4f4f4;
+    width: 10%;
+}
+
+/* type : tous les titres h2 */
+h2 { 
+  color: #ee4a09; 
+  border-bottom: 3px solid #dbee09;
+  padding-bottom: 4px;
+  margin-top: 30px;
+}
+
+/*3. Les liens et les séparateurs*/
+a{
+  text-decoration: none;
+}
+
+a:hover{
+  color: #C8551B;
+  text-decoration: underline;
+}
+
+/*4. Classes et identifiants*/
+.centre { text-align: center; }
+
+#photo-profil {
+  display: block;
+  margin: 0 auto;
+  border-radius: 50%;
+  border: 4px solid #e0e40a;
+
+ }
+
+ .menu {
+  background-color: #0E4D2F;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+ }
+
+ .menu a {
+  color: white;
+  font-weight: bold;
+  margin: 0 12px;
+ }
+
+ /*5. Les tableaux*/
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background-color: #f4f4f4;
+  margin-top: 20px;
+}
+
+caption {
+  font-weight: bold;
+  padding: 8px;
+}
+
+th, td{
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #0E4D2F;
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/*6. Les formulaires*/
+form {
+  background-color: #f4f4f4;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+label {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+input[type="checkbox"] {
+  width: auto;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid #0E4D2F;
+}
+
+button {
+  margin: 15px;
+  background-color: #f50909;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #185600;
+}
+
+/* classe : <p class="presentation"> */
+.presentation { font-size: 1.1rem; }
+
+/* identifiant : <img id="photo"> */
+#photo { border: 4px solid #e0e40a; }
+ 
+/* descendant : les liens dans <nav> */
+nav a {
+  color: #0E4D2F;
+  font-weight: bold;
+}
+
+/* pseudo-classe : au survol */
+nav a:hover { color: #C8551B; }
+
+* { box-sizing: border-box; }
+ 
+#photo { border-radius: 50%; }
+ 
+.carte {
+  background: white;
+  padding: 1rem 1.5rem;   /* intérieur */
+  margin: 1rem 0;         /* extérieur */
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.1);
+}
+ 
+table { border-collapse: collapse; }
+th, td {
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid #DCE5E0;
+}
+
+/* Flexbox : l’en-tête et le menu */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+ 
+/* Grid : deux colonnes égales */
+.grille {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+.profil {
+  flex-direction: column;
+  text-align: center;
+}
+ 
+@media (min-width: 700px) {
+  .grille {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .profil {
+    flex-direction: row;
+    text-align: left;
+  }
+}
